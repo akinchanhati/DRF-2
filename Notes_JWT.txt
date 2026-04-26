@@ -1,0 +1,16 @@
+How JWT Works in Authentication Flow
+
+1.  User logs in with credentials (email/password).
+
+2.  Server verifies credentials, then returns:
+
+3.  Access token (short-lived)
+4.  Refresh token (longer-lived)
+
+5.  Client stores the tokens (SharedPreferences for Android, UserDefaults for iOS, localStorage/cookies for web).
+
+6.  For every request to a protected route, client sends:
+
+7.  Authorization: Bearer <access_token>
+
+8.  Server decodes the token using SECRET_KEY and authenticates the user.

@@ -1,0 +1,34 @@
+pip install django
+pip install python-dotenv
+pip install djangorestframework
+
+pip install psycopg2        # allowing Python code to connect, interact with PostgreSQL database.
+pip install django-cors-headers
+pip install PyJWT
+-------------------------------
+
+python manage.py startapp core
+python manage.py startapp account
+-------------------------------
+python manage.py makemigrations
+-------------------------------
+python manage.py sqlmigrate core filename
+-------------------------------
+python manage.py migrate
+-------------------------------
+python manage.py createsuperuser
+username: admin@gmail.com
+password: admin
+---------------------------------
+
+python manage.py dbshell
+ALTER TABLE core_customer ADD COLUMN department TEXT;
+// VERIFY COLUMN WAS ADDED
+PRAGMA table_info(core_customer);
+
+UPDATE core_customer SET department = 'blockchain' WHERE id = 2;
+SELECT * FROM core_customer WHERE id = 1;
+.exit
+
+-----------------------------------
+python manage.py runserver 0.0.0.0:8000

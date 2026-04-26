@@ -1,0 +1,80 @@
+2025-05-10 06:37:45.923 [info] 2025-05-10T01:07:45.895Z extension INFO  Activating extension... [
+  {
+    id: 'mongodb.mongodb-vscode',
+    version: '1.13.2',
+    mode: 'Production',
+    kind: 'UI',
+    extensionPath: '/Users/swarupsaha/.vscode/extensions/mongodb.mongodb-vscode-1.13.2',
+    logPath: '/Users/swarupsaha/Documents/Python/django/Angular_JWT_DRF/first_local/~/.vscode/logs/20250510T063523/window1/exthost/mongodb.mongodb-vscode',
+    workspaceStoragePath: undefined,
+    globalStoragePath: '/Users/swarupsaha/Documents/Python/django/Angular_JWT_DRF/first_local/~/.vscode/User/globalStorage/mongodb.mongodb-vscode',
+    defaultConnectionSavingLocation: 'Global',
+    buildInfo: {
+      nodeVersion: 'v20.19.0',
+      runtimePlatform: 'darwin',
+      runtimeArch: 'x64'
+    }
+  }
+]
+
+2025-05-10 06:37:45.923 [info] 2025-05-10T01:07:45.896Z language server controller INFO  Creating MongoDB Language Server... [
+  {
+    extensionPath: '/Users/swarupsaha/.vscode/extensions/mongodb.mongodb-vscode-1.13.2',
+    languageServer: {
+      id: 'mongodbLanguageServer',
+      name: 'MongoDB Language Server',
+      path: '/Users/swarupsaha/.vscode/extensions/mongodb.mongodb-vscode-1.13.2/dist/languageServer.js',
+      documentSelector: '[{"pattern":"**/*.mongodb.js"},{"pattern":"**/*.mongodb"}]'
+    }
+  }
+]
+
+2025-05-10 06:37:45.923 [info] 2025-05-10T01:07:45.903Z participant INFO  Chat participant created [ { participantId: 'mongodb.participant' } ]
+
+2025-05-10 06:37:45.923 [info] 2025-05-10T01:07:45.904Z language server controller INFO  Starting the language server... []
+
+2025-05-10 06:37:45.954 [info] 2025-05-10T01:07:45.954Z telemetry INFO  Segment analytics activated [
+  {
+    anonymousId: 'f02ea6bb-0109-4ad8-bfa3-bbefd1bc71cd',
+    traits: {
+      device_id: '98dab8499aa6883688d9a9055813fdd6466c62b6c442f35b8256932ed38f6744'
+    }
+  }
+]
+
+2025-05-10 06:37:46.372 [info] 2025-05-10T01:07:46.371Z webview controller INFO  Opening webview... []
+
+2025-05-10 06:37:46.373 [info] 2025-05-10T01:07:46.372Z language server controller INFO  MongoDBService initialized. Sending default settings... {"extensionPath":"/Users/swarupsaha/.vscode/extensions/mongodb.mongodb-vscode-1.13.2","connectionId":null,"hasConnectionString":false,"hasConnectionOptions":false} []
+
+2025-05-10 06:37:56.777 [info] 2025-05-10T01:07:56.777Z connection controller INFO  connectWithURI command called []
+
+2025-05-10 06:37:57.619 [info] 2025-05-10T01:07:57.619Z telemetry INFO  Telemetry sent [
+  {
+    anonymousId: 'f02ea6bb-0109-4ad8-bfa3-bbefd1bc71cd',
+    event: 'Command Run',
+    properties: {
+      extension_version: '1.13.2',
+      device_id: '98dab8499aa6883688d9a9055813fdd6466c62b6c442f35b8256932ed38f6744',
+      command: 'mdb.openOverviewPage'
+    }
+  }
+]
+
+2025-05-10 06:37:59.732 [info] 2025-05-10T01:07:59.717Z extension INFO  Deactivating extension... []
+
+2025-05-10 06:37:59.732 [info] 2025-05-10T01:07:59.717Z connection controller INFO  Disconnect called, currently connected to [ null ]
+
+2025-05-10 06:37:59.732 [info] 2025-05-10T01:07:59.718Z language server controller INFO  Changing MongoDBService active connection... [ { connectionId: null } ]
+
+2025-05-10 06:37:59.732 [info] 2025-05-10T01:07:59.718Z connection controller ERROR Unable to disconnect: no active connection []
+
+2025-05-10 06:37:59.733 [info] 2025-05-10T01:07:59.719Z connection controller INFO  Disconnect called, currently connected to [ null ]
+
+2025-05-10 06:37:59.733 [info] 2025-05-10T01:07:59.720Z language server controller INFO  Changing MongoDBService active connection... [ { connectionId: null } ]
+
+2025-05-10 06:37:59.733 [info] 2025-05-10T01:07:59.720Z connection controller ERROR Unable to disconnect: no active connection []
+
+2025-05-10 06:37:59.733 [info] 2025-05-10T01:07:59.733Z language server controller INFO  Deactivating the language server... []
+
+2025-05-10 06:37:59.733 [info] 2025-05-10T01:07:59.733Z language server controller INFO  Deactivating the language server... []
+

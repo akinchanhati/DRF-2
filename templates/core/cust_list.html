@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" name="GET">
+        <input type="search" name="cust_name"><br>
+        <button type="submit">Search</button>
+    </form>
+    <h3>Customer List</h3>
+    {% for cust_object in cust_objects %}
+        {{cust_object.id}}
+        {{cust_object.name}}
+        {{cust_object.address}}
+        {{cust_object.department}}
+    {% endfor %}
+</body>
+</html>

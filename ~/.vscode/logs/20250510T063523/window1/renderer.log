@@ -1,0 +1,30 @@
+2025-05-10 06:35:24.188 [info] Started local extension host with pid 17139.
+2025-05-10 06:35:24.500 [info] ComputeTargetPlatform: darwin-x64
+2025-05-10 06:35:24.535 [info] [sourcegraph.cody-ai]: Command `cody.command.autoedit.open-debug-panel` already registered by Cody: AI Code Assistant (sourcegraph.cody-ai)
+2025-05-10 06:35:24.553 [warning] [ms-azuretools.vscode-docker]: Cannot register 'docker.languageserver.diagnostics.deprecatedMaintainer'. This property is already registered.
+2025-05-10 06:35:24.553 [warning] [ms-azuretools.vscode-docker]: Cannot register 'docker.languageserver.diagnostics.emptyContinuationLine'. This property is already registered.
+2025-05-10 06:35:24.554 [warning] [ms-azuretools.vscode-docker]: Cannot register 'docker.languageserver.diagnostics.directiveCasing'. This property is already registered.
+2025-05-10 06:35:24.554 [warning] [ms-azuretools.vscode-docker]: Cannot register 'docker.languageserver.diagnostics.instructionCasing'. This property is already registered.
+2025-05-10 06:35:24.554 [warning] [ms-azuretools.vscode-docker]: Cannot register 'docker.languageserver.diagnostics.instructionCmdMultiple'. This property is already registered.
+2025-05-10 06:35:24.554 [warning] [ms-azuretools.vscode-docker]: Cannot register 'docker.languageserver.diagnostics.instructionEntrypointMultiple'. This property is already registered.
+2025-05-10 06:35:24.555 [warning] [ms-azuretools.vscode-docker]: Cannot register 'docker.languageserver.diagnostics.instructionHealthcheckMultiple'. This property is already registered.
+2025-05-10 06:35:24.555 [warning] [ms-azuretools.vscode-docker]: Cannot register 'docker.languageserver.diagnostics.instructionJSONInSingleQuotes'. This property is already registered.
+2025-05-10 06:35:24.555 [warning] [ms-azuretools.vscode-docker]: Cannot register 'docker.languageserver.diagnostics.instructionWorkdirRelative'. This property is already registered.
+2025-05-10 06:35:24.555 [warning] [ms-azuretools.vscode-docker]: Cannot register 'docker.languageserver.formatter.ignoreMultilineInstructions'. This property is already registered.
+2025-05-10 06:35:24.557 [warning] [redhat.java]: Cannot register 'redhat.telemetry.enabled'. This property is already registered.
+2025-05-10 06:35:24.557 [warning] [redhat.vscode-rsp-ui]: Cannot register 'redhat.telemetry.enabled'. This property is already registered.
+2025-05-10 06:35:24.558 [warning] [Timuchen.ton-solidity-language-server-bundle]: Cannot register 'languageServerExample.maxNumberOfProblems'. This property is already registered.
+2025-05-10 06:35:24.558 [warning] [Timuchen.ton-solidity-language-server-bundle]: Cannot register 'ton-solidity.intelliSense'. This property is already registered.
+2025-05-10 06:35:24.558 [warning] [Timuchen.ton-solidity-language-server-bundle]: Cannot register 'soliditytop.binPath'. This property is already registered.
+2025-05-10 06:35:24.558 [warning] [Timuchen.ton-solidity-language-server-bundle]: Cannot register 'soliditytop.args'. This property is already registered.
+2025-05-10 06:35:24.558 [warning] [Timuchen.ton-solidity-language-server-bundle]: Cannot register 'soliditytop.startOn'. This property is already registered.
+2025-05-10 06:35:24.559 [warning] [Timuchen.ton-solidity-language-server-bundle]: Cannot register 'solidity.format.indentAfterBullet'. This property is already registered.
+2025-05-10 06:35:24.559 [warning] [Timuchen.ton-solidity-language-server-bundle]: Cannot register 'solidity.trace.server'. This property is already registered.
+2025-05-10 06:35:24.559 [warning] [Timuchen.ton-solidity-language-server-bundle]: Cannot register 'solidity.compilerOptions.remappings'. This property is already registered.
+2025-05-10 06:35:24.559 [warning] [twxs.cmake]: Cannot register 'cmake.cmakePath'. This property is already registered.
+2025-05-10 06:35:24.906 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-05-10 06:35:25.487 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-05-10 06:35:27.934 [error] [Extension Host] DelegatingProxy: Loaded 215 CA certs from noxide
+2025-05-10 06:35:28.520 [info] [perf] Render performance baseline is 21ms
+2025-05-10 06:35:31.078 [error] command 'authStatus.update' not found
+2025-05-10 06:35:32.410 [warning] Authentication provider codeium_auth was not declared in the Extension Manifest.

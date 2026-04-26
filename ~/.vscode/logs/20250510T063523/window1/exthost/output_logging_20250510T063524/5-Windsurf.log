@@ -1,0 +1,38 @@
+(VSCode) 2025-05-10 06:35:28.346 [INFO]: mac-ca initialized
+(VSCode) 2025-05-10 06:35:30.207 [INFO]: No proxy settings found
+(VSCode) 2025-05-10 06:35:32.407 [INFO]: Checking network connection...
+(VSCode) 2025-05-10 06:35:32.474 [INFO]: Creating manager directory: /var/folders/f0/6bbhqnbx2dxfh0j6vmy0cj480000gn/T/c79345b5-e490-4937-8742-b19c9b6379ec/codeium/manager
+(VSCode) 2025-05-10 06:35:32.894 [INFO]: Using cached LS with valid crc32: /Users/swarupsaha/.vscode/extensions/codeium.codeium-1.46.1/dist/3d77d36b54024ba2297f94bd63f3cdb90ad0ad66/language_server_macos_x64
+(VSCode) 2025-05-10 06:35:32.899 [INFO]: Language server started
+2025/05/10 06:35:32 maxprocs: Leaving GOMAXPROCS=12: CPU quota undefined
+I0510 06:35:33.001241 17216 main.go:583] [Language Server Manager] Setting GOMAXPROCS to 4
+I0510 06:35:33.001379 17216 main.go:725] [Language Server Manager] Release 1.46.1 (3d77d36b54024ba2297f94bd63f3cdb90ad0ad66)
+I0510 06:35:33.001408 17216 main.go:804] [Language Server Manager] Starting language server manager with pid 17216
+I0510 06:35:33.001658 17216 main.go:125] [Language Server Manager] Manager acquired its lock file /var/folders/f0/6bbhqnbx2dxfh0j6vmy0cj480000gn/T/c79345b5-e490-4937-8742-b19c9b6379ec/codeium/manager/locks/manager.lock
+I0510 06:35:33.004317 17216 main.go:266] [Language Server Manager] Waiting for random port file in /var/folders/f0/6bbhqnbx2dxfh0j6vmy0cj480000gn/T/c79345b5-e490-4937-8742-b19c9b6379ec/codeium/manager/child_random_port_1746839133001740000_3043688207224905398 to be created
+2025/05/10 06:35:33 maxprocs: Leaving GOMAXPROCS=12: CPU quota undefined
+I0510 06:35:33.107527 17217 main.go:583] Setting GOMAXPROCS to 4
+I0510 06:35:33.107716 17217 main.go:798] Starting language server process with pid 17217
+I0510 06:35:33.107754 17217 server.go:272] Language server will attempt to listen on host 127.0.0.1
+I0510 06:35:33.107854 17217 server.go:279] Language server listening on random port at 51927
+2025/05/10 06:35:33 [proxy.Provider.readDarwinNetworkSettingProxy]: Automatic proxy is not enabled.
+2025/05/10 06:35:33 [proxy.Provider.readDarwinNetworkSettingProxy]: https proxy is not enabled.
+(VSCode) 2025-05-10 06:35:33.421 [INFO]: No Network Issue connecting to https://server.codeium.com/healthz
+I0510 06:35:34.868393 17217 web_server.go:262] Chat Web Server listening at ws://127.0.0.1:51933
+I0510 06:35:35.013174 17217 server.go:938] Local search is enabled, will index local files.
+I0510 06:35:35.013219 17217 server.go:942] Using 3 indexer workers
+I0510 06:35:35.027068 17217 server.go:1095] Child process attempting to acquire lock file /var/folders/f0/6bbhqnbx2dxfh0j6vmy0cj480000gn/T/c79345b5-e490-4937-8742-b19c9b6379ec/codeium/manager/locks/child_lock_1746839133001821000_5878138722518919826
+I0510 06:35:35.027225 17217 server.go:1103] Child process acquired lock file /var/folders/f0/6bbhqnbx2dxfh0j6vmy0cj480000gn/T/c79345b5-e490-4937-8742-b19c9b6379ec/codeium/manager/locks/child_lock_1746839133001821000_5878138722518919826
+51937
+I0510 06:35:35.126028 17216 main.go:302] [Language Server Manager] Found random server port 51927
+I0510 06:35:35.126070 17216 main.go:303] [Language Server Manager] Found random lsp port 51937
+I0510 06:35:35.126088 17216 main.go:310] [Language Server Manager] Attempting to connect to language server at 127.0.0.1:51927
+I0510 06:35:35.139842 17216 main.go:179] [Language Server Manager] Fixing language server port at 51927
+I0510 06:35:35.139877 17216 main.go:364] [Language Server Manager] Successfully connected to new language server at 127.0.0.1:51927
+(VSCode) 2025-05-10 06:35:35.173 [INFO]: Found language server running on port 51927
+(VSCode) 2025-05-10 06:35:35.604 [INFO]: openAllTextDocuments took 3.1839060000002064ms
+(VSCode) 2025-05-10 06:37:59.708 [INFO]: Disposing language server process
+(VSCode) 2025-05-10 06:37:59.708 [INFO]: Deleting manager directory: /var/folders/f0/6bbhqnbx2dxfh0j6vmy0cj480000gn/T/c79345b5-e490-4937-8742-b19c9b6379ec/codeium/manager
+(VSCode) 2025-05-10 06:37:59.710 [INFO]: Successfully disposed language server
+(VSCode) 2025-05-10 06:37:59.743 [ERROR]: Canceled
+W0510 06:37:59.708905 17216 main.go:129] [Language Server Manager] Got signal terminated, shutting down

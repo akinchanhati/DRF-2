@@ -1,0 +1,5 @@
+2025-05-10 06:35:24.715 [info] ComputeTargetPlatform: darwin-x64
+2025-05-10 06:35:24.770 [error] [/Users/swarupsaha/.vscode/extensions/github.copilot-chat-0.26.7]: This extension is using the API proposals 'defaultChatParticipant' and 'chatParticipantPrivate' that are not compatible with the current version of VS Code.
+2025-05-10 06:35:24.787 [error] [/Users/swarupsaha/.vscode/extensions/github.copilot-chat-0.26.7]: This extension is using the API proposals 'defaultChatParticipant' and 'chatParticipantPrivate' that are not compatible with the current version of VS Code.
+2025-05-10 06:35:24.981 [info] Deleted marked for removal extension from disk github.copilot-chat /Users/swarupsaha/.vscode/extensions/github.copilot-chat-0.26.7
+2025-05-10 06:35:28.066 [info] ComputeTargetPlatform: darwin-x64

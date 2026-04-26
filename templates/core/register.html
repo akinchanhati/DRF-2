@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Register</title>
+</head>
+<body>
+    <h4>Enter Your Details</h4>
+    <form action="{% url 'register' %}" method="POST">
+        {% csrf_token %}
+        <table>
+            <tr>
+                <td>Enter Age</td>
+                <td><input type="text" name="name" placeholder="Enter name"></td>
+            </tr>
+            <tr>
+                <td>Enter address</td>
+                <td><input type="text" name="address" placeholder="Enter address"></td>
+            </tr>
+            <tr>
+                <td>Enter department</td>
+                <td><input type="text" name="department" placeholder="Enter department"></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="submit" value="Submit">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <!-- Display the response message if available -->
+    {% if message %}
+        <p>{{ message }}</p>
+    {% endif %}
+</body>
+</html>

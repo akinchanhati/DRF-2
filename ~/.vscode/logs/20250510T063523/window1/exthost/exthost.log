@@ -1,0 +1,82 @@
+2025-05-10 06:35:24.808 [info] Extension host with pid 17139 started
+2025-05-10 06:35:24.835 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-05-10 06:35:24.877 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-05-10 06:35:24.879 [info] ExtensionService#_doActivateExtension fabiospampinato.vscode-highlight, startup: true, activationEvent: '*'
+2025-05-10 06:35:24.902 [info] ExtensionService#_doActivateExtension formulahendry.auto-rename-tag, startup: true, activationEvent: '*'
+2025-05-10 06:35:24.930 [info] ExtensionService#_doActivateExtension johnpapa.vscode-peacock, startup: true, activationEvent: '*'
+2025-05-10 06:35:25.004 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-05-10 06:35:25.047 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-05-10 06:35:25.128 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-05-10 06:35:25.136 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-05-10 06:35:25.186 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-05-10 06:35:25.227 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-05-10 06:35:25.244 [info] ExtensionService#_doActivateExtension sourcegraph.cody-ai, startup: false, activationEvent: 'onLanguage'
+2025-05-10 06:35:27.758 [info] Eager extensions activated
+2025-05-10 06:35:27.798 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:27.799 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:27.814 [info] ExtensionService#_doActivateExtension bradlc.vscode-tailwindcss, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:27.845 [info] ExtensionService#_doActivateExtension Codeium.codeium, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:28.348 [info] ExtensionService#_doActivateExtension dbaeumer.vscode-eslint, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:28.374 [info] ExtensionService#_doActivateExtension dsznajder.es7-react-js-snippets, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:28.772 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:28.823 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:29.150 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:29.388 [info] ExtensionService#_doActivateExtension hoovercj.vscode-power-mode, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:29.395 [info] ExtensionService#_doActivateExtension kleber-swf.unity-code-snippets, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:29.396 [info] ExtensionService#_doActivateExtension ms-dotnettools.vscode-dotnet-runtime, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:29.453 [info] ExtensionService#_doActivateExtension ms-vscode-remote.remote-containers, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:29.586 [info] ExtensionService#_doActivateExtension Postman.postman-for-vscode, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:29.992 [info] ExtensionService#_doActivateExtension vscode-icons-team.vscode-icons, startup: false, activationEvent: 'onStartupFinished'
+2025-05-10 06:35:31.078 [error] Error: command 'authStatus.update' not found
+    at FKe.n (vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js:1845:1341)
+    at FKe.executeCommand (vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js:1845:1273)
+2025-05-10 06:35:31.078 [error] Error: command 'authStatus.update' not found
+    at FKe.n (vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js:1845:1341)
+    at FKe.executeCommand (vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js:1845:1273)
+2025-05-10 06:37:45.339 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2025-05-10 06:37:45.349 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onLanguage:json'
+2025-05-10 06:37:45.378 [info] ExtensionService#_doActivateExtension mongodb.mongodb-vscode, startup: false, activationEvent: 'onLanguage:json'
+2025-05-10 06:37:59.684 [info] Extension host terminating: renderer closed the MessagePort
+2025-05-10 06:37:59.723 [error] Error: Webview is disposed
+    at uG.c (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:170:20838)
+    at uG.get webview [as webview] (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:170:20005)
+    at Rp.sendMessageToWebview (/Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:6897324)
+    at /Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:7133937
+    at Map.forEach (<anonymous>)
+    at bw.broadcast (/Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:7133922)
+    at /Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:7173824
+    at Wb.h (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:119:41524)
+    at Wb.g (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:119:40601)
+    at Wb.executeCommand (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:119:40508)
+    at Object.executeCommand (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:170:31026)
+    at g.<anonymous> (/Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:6587598)
+    at Generator.next (<anonymous>)
+    at /Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:6581142
+    at new Promise (<anonymous>)
+    at r (/Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:6580876)
+    at g.executeVSCodeCommand (/Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:6587482)
+    at Object.onDidTabClose (/Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:7139681)
+    at ed.value (/Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:6895940)
+    at P.B (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2373)
+    at P.fire (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2591)
+    at uG.dispose (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:170:19904)
+    at Rp.dispose (/Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:6896391)
+    at bw._untrackTab (/Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:7133617)
+    at /Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:7133858
+    at Map.forEach (<anonymous>)
+    at bw.dispose (/Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:7133840)
+    at Module.Cx (/Users/swarupsaha/.vscode/extensions/postman.postman-for-vscode-1.11.2/dist/extension.js:2:7195996)
+    at PJ.eb (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:11724)
+    at file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:9874
+    at Array.map (<anonymous>)
+    at PJ.$ (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:9862)
+    at PJ.terminate (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:123:10105)
+    at v2.terminate (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:124:1434)
+    at us (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:225:5702)
+    at MessagePortMain.<anonymous> (file:///Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/workbench/api/node/extensionHostProcess.js:225:2249)
+    at MessagePortMain.emit (node:events:524:28)
+    at MessagePortMain.emit (node:domain:489:12)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+    at Object.topLevelDomainCallback (node:domain:161:15)
+    at Object.callbackTrampoline (node:internal/async_hooks:128:24) postman-for-vscode.auth.cancel {"value":"Postman.postman-for-vscode","_lower":"postman.postman-for-vscode"}
+2025-05-10 06:37:59.788 [info] Extension host with pid 17139 exiting with code 0
